@@ -2,6 +2,8 @@
 
 > A platform that brings educational opportunities, scholarships, volunteering opportunities, and job openings into one place.
 
+`Note: The source code is not publicly available, in compliance with company confidentiality and intellectual property rights.`
+
 🌐 **Live Website:** [Visit YourWay](https://yourway.masar-initive.online/)
 
 ---
